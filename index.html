@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <section class="hero-card">
+            <div class="hero-header">
+                <div>
+                    <p class="eyebrow">Recipe Keeper</p>
+                    <h1>Easy recipe list11111123</h1>
+                    <p class="hero-copy">Add your favorite recipes, save them in a list, and delete any entry with one click.</p>
+                </div>
+            </div>
+            <form id="recipe-form" class="recipe-form">
+                <div class="field-group">
+                    <label for="recipe-name">Recipe name</label>
+                    <input type="text" id="recipe-name" placeholder="E.g. Avocado toast" required>
+                </div>
+                <div class="field-group">
+                    <label for="recipe-description">Description</label>
+                    <textarea id="recipe-description" placeholder="Add a short description" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="primary-btn">Add recipe</button>
+            </form>
+        </section>
+
+        <section class="recipes-section">
+            <div class="section-header">
+                <h2>My recipes</h2>
+                <p>Click the delete icon to remove a recipe.</p>
+            </div>
+            <ul id="recipe-list" class="recipe-list"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+:root {
+    --bg: #0f172a;
+    --panel: #111827;
+    --panel-alt: #1f2937;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --accent-strong: #0ea5e9;
+    --danger: #f87171;
+    --shadow: 0 24px 60px rgba(15, 23, 42, 0.35);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, rgba(56, 189, 248, 0.14), transparent 36%),
+                radial-gradient(circle at 80% 20%, rgba(168, 85, 247, 0.14), transparent 28%),
+                linear-gradient(180deg, #0b1120 0%, #0d1324 100%);
+    color: var(--text);
+    padding: 32px;
+}
+
+.app-shell {
+    max-width: 960px;
+    margin: 0 auto;
+    display: grid;
+    gap: 28px;
+}
+
+.hero-card, .recipes-section {
+    background: rgba(15, 23, 42, 0.82);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+    padding: 30px;
+    backdrop-filter: blur(16px);
+}
+
+.hero-header {
+    display: grid;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.eyebrow {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.25em;
+    color: var(--accent);
+    margin: 0;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(2rem, 2.6vw, 3rem);
+    line-height: 1.05;
+}
+
+.hero-copy {
+    margin: 0;
+    color: var(--muted);
+    max-width: 670px;
+}
+
+.recipe-form {
+    display: grid;
+    gap: 18px;
+}
+
+.field-group {
+    display: grid;
+    gap: 8px;
+}
+
+label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
+    padding: 14px 16px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+input[type="text"]:focus, textarea:focus {
+    border-color: rgba(56, 189, 248, 0.7);
+    transform: translateY(-1px);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.primary-btn {
+    width: fit-content;
+    background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+    color: #0f172a;
+    border: none;
+    border-radius: 14px;
+    padding: 14px 22px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 18px 30px rgba(56, 189, 248, 0.18);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.section-header h2 {
+    margin: 0;
+    font-size: 1.4rem;
+}
+
+.section-header p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.recipe-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 16px;
+}
+
+.recipe-card {
+    display: grid;
+    gap: 12px;
+    padding: 22px;
+    border-radius: 22px;
+    background: rgba(15, 23, 42, 0.92);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.recipe-card header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.recipe-card h3 {
+    margin: 0;
+    font-size: 1.15rem;
+}
+
+.recipe-card p {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.delete-btn {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 14px;
+    background: rgba(248, 113, 113, 0.16);
+    color: #fca5a5;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.delete-btn:hover {
+    background: rgba(248, 113, 113, 0.34);
+    transform: translateY(-1px);
+}
+
+.title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.favorite-btn {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 12px;
+    background: rgba(148, 163, 184, 0.12);
+    color: var(--muted);
+    cursor: pointer;
+    font-size: 1.25rem;
+    line-height: 1;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.favorite-btn:hover {
+    background: rgba(250, 204, 21, 0.18);
+    color: #facc15;
+    transform: translateY(-1px);
+}
+
+.favorite-btn.is-favorite {
+    background: rgba(250, 204, 21, 0.22);
+    color: #facc15;
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 20px;
+    }
+
+    .hero-card, .recipes-section {
+        padding: 24px;
+    }
+
+    .section-header {
+        align-items: flex-start;
+    }
+}
